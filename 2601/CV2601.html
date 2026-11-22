@@ -1,0 +1,152 @@
+<!--
+
+To do list:
+ - Font compatibility and testing
+ - LaTeX embedding
+ - Review other pages for updates.
+
+ - Add to CV: DSI poster session (11/12/19)
+
+-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd" >
+<html>
+	<head>
+		<link rel="stylesheet" type="text/css" href="../main.css" id="main"/>
+		<link rel="shortcut icon" href="../img/bus.ico">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cormorant|Cantarell">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text">
+		<title> Pramesh Kumar </title>
+		<style>
+			/* Two-column layout: lectures (CVL2601) on the left, labs (CVP2601) on the right */
+			.twocol {
+				/* wider than the 770px text column so every title fits on one line;
+				   stays centred under the page heading */
+				width: 960px;
+				margin-left: calc((770px - 960px) / 2);
+				display: flex;
+				flex-wrap: wrap;
+				gap: 40px;
+				align-items: flex-start;
+			}
+			.twocol .col {
+				flex: 1 1 320px;   /* stacks into one column on narrow screens */
+				min-width: 0;
+			}
+			/* bullet and link side by side; wrapped titles indent under the text */
+			.twocol li.uncollapsible {
+				display: flex;
+				align-items: baseline;
+				padding-top: 0;      /* match the item spacing of the CVL8550 page */
+				padding-bottom: 0;
+				white-space: nowrap;  /* keep each title on one line */
+			}
+			.twocol li.uncollapsible:before {
+				float: none;
+				flex: none;
+			}
+		</style>
+	</head>
+	<body>
+		<!-- MathJax -->
+		<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+		<div class=wrapper> <!-- Wrapper class, contains entire web page -->
+			<div class=topblock>
+				<div class=topcontent>
+					<div id="name">
+					<h1> <a href="https://prameshk.github.io/"> Pramesh Kumar </a> </h1>
+					</div>
+					<div id="menubar">
+						<a href="../index.html#about">ABOUT</a>
+						<a href="../positions.html" style="color:#ebc800;background-color:#7A0019">POSITIONS</a>
+						<a href="../research.html">RESEARCH</a>
+						<a href="../publications.html">PUBLICATIONS</a>
+						<a href="../teaching.html">TEACHING</a>
+						<a href="../pictures.html">PICTURES</a>
+						<a href="../blog.html">BLOG</a>
+					</div>
+				</div>
+			</div>
+
+			<div class=centerblock>
+				<div class=maintext>
+					<div class=mainsection>
+						<a class="anchor" name="projects"></a>
+						<div class=lalign>
+
+							<div class="twocol">
+
+								<!-- ===================== LEFT COLUMN: CVL2601 ===================== -->
+								<div class="col lalign" id="CVL2601">
+									<h2> CVL2601 (Lectures) </h2>
+
+									<h3 align="left"> Course syllabus </h3>
+									<p> <a style="float:left;color:#6147f5" href="../2601/CVL2601/Syllabus_lecture.pdf">Download</a> </p><br>
+
+									<h3 align="left"> Lectures </h3>
+									<ul>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 0 Course Logistics.pdf">Lecture 0: Course logistics</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 1 Intro to the course.pdf">Lecture 1: Introduction to the course</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 2 Intro to transportation planning.pdf">Lecture 2: Introduction to transportation planning</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 3 Probability review.pdf">Lecture 3: Probability review</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 4 Linear Regression.pdf">Lecture 4: Linear regression</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 5 Trip Generation.pdf">Lecture 5: Trip generation</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 6 Trip Distribution.pdf">Lecture 6: Trip distribution</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 7 Mode choice.pdf">Lecture 7: Mode choice</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 8 Shortest Path Traffic Assignment.pdf">Lecture 8: Shortest path and traffic assignment</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 9 Project Evaluation.pdf">Lecture 9: Project evaluation</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 10 Overview of transit planning.pdf">Lecture 10: Overview of transit planning</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 11 Introduction to traffic engineering.pdf">Lecture 11: Introduction to traffic engineering</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 12 Traffic stream variables and sensing.pdf">Lecture 12: Traffic stream variables and sensing</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 13 Cumulative curves and fundamental diagram.pdf">Lecture 13: Cumulative curves and fundamental diagram</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 14 Queuing models.pdf">Lecture 14: Queuing models</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 15 Shockwaves.pdf">Lecture 15: Shockwaves</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="../2601/CVL2601/Lec/Lecture 16 Traffic signals.pdf">Lecture 16: Traffic signals</a></li>
+										<li class="uncollapsible"><a style="color:#6147f5" href="">Lecture 17: Capacity and LOS</a></li>
+									</ul>
+								</div>
+
+								<!-- ===================== RIGHT COLUMN: CVP2601 ===================== -->
+								<div class="col lalign" id="CVP2601">
+									<h2> CVP2601 (Labs) </h2>
+
+									<h3 align="left"> Course syllabus </h3>
+									<p> <a style="float:left;color:#44aa00" href="../2601/CVP2601/Syllabus_lab.pdf">Download</a> </p><br>
+
+									<h3 align="left"> Labs </h3>
+									<ul>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 1 Introduction.pdf">Lab 1: Introduction</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 2 Trip Generation.pdf">Lab 2: Trip generation</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 3 Linear Model Diagnostics.pdf">Lab 3: Linear model diagnostics</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 4 Creating logit models in R.pdf">Lab 4: Creating logit models in R</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 5 Coding Dijkstras in R.pdf">Lab 5: Coding Dijkstra's algorithm in R</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 6 Traffic Assignment.pdf">Lab 6: Traffic assignment</a></li>
+										<!-- note: this filename has two spaces after "7" -->
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 7  Transit data.pdf">Lab 7: Transit data</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 8 Creating accessibility maps using QGIS.mp4">Lab 8: Creating accessibility maps using QGIS (video)</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 9 Spot Speed Study.pdf">Lab 9: Spot speed study</a></li>
+										<li class="uncollapsible"><a style="color:#44aa00" href="../2601/CVP2601/Labs/Lab 10 Intersection Turning Movement Count.pdf">Lab 10: Intersection turning movement count</a></li>
+									</ul>
+								</div>
+
+							</div> <!-- twocol -->
+							<br>
+
+						</div>
+					</div>
+				</div> <!-- maintext -->
+			</div> <!-- centerblock -->
+
+			<div class=bottomblock>
+				<div class=bottomtext>
+					CONTACT: pkk[AT]iitd.ac.in
+				</div>
+
+				<div id="copy">
+					<img src="../img/cc.png" height="15px" style="display:inline-block; padding:-10px;"> LICENSED UNDER CC BY-SA 2015-2021.
+				</div>
+
+			</div>
+		</div> <!--wrapper -->
+	</body>
+</html>
